@@ -8,7 +8,7 @@ export class AlbertIOfMonaco extends Leader {
   }
 
   name(): string {
-    return 'Albert I';
+    return 'Albert I of Monaco';
   }
 }
 

@@ -8,9 +8,9 @@ exports.attributes = void 0;
 exports.attributes = {
     people: 'Scottish',
     nation: 'Scotland',
-    colors: ['#FCD116', '#C8102E'],
+    colors: ['#005EB8', '#FFFFFF'],
     awayColors: [
-        ['#005EB8', '#FFFFFF'],
+        ['#FCD116', '#C8102E'],
         ['#C8102E', '#FCD116'],
     ],
 };

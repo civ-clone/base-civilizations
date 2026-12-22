@@ -22,11 +22,11 @@ exports.cityNames = [
     'Hisar',
     'Jizzakh',
     'Akhsikath',
-    'Shiberghan',
     'Astarabad',
     'Sabzevar',
     'Istaravshan',
     'Qubadiyan',
+    'Nasaf',
 ];
 exports.default = exports.cityNames;
 //# sourceMappingURL=cityNames.js.map

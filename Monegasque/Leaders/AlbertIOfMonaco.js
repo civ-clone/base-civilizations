@@ -8,7 +8,7 @@ class AlbertIOfMonaco extends Leader_1.default {
         return Monegasque_1.default;
     }
     name() {
-        return 'Albert I';
+        return 'Albert I of Monaco';
     }
 }
 exports.AlbertIOfMonaco = AlbertIOfMonaco;

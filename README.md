@@ -16,3 +16,6 @@ Each civilization's `attributes` has `people`, `nation`, `colors` (fill, then ed
 
 The leaders are rulers or heads of state, at least two for each civilization where history gives them, including a woman
 wherever one ruled; no one living is included.
+
+`roster` imports every civilization it lists, so a game using it needs its peer dependencies installed: the
+`base-civilization-*` packages whose civilizations get extra leaders or lend and borrow city names.

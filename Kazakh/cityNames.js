@@ -6,9 +6,9 @@ exports.cityNames = void 0;
  *  (core-civilization's `CityNameRegistry`, the first as the capital), as nothing here registers itself.
  */
 exports.cityNames = [
+    'Turkistan',
     'Almaty',
     'Astana',
-    'Turkistan',
     'Sygnak',
     'Otrar',
     'Sayram',

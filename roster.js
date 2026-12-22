@@ -45,7 +45,6 @@ const GetulioVargas_1 = require("./ExtraLeaders/Brazilian/GetulioVargas");
 const Giblite_1 = require("./Giblite/Giblite");
 const attributes_10 = require("./Giblite/attributes");
 const cityNames_10 = require("./Giblite/cityNames");
-const HamilcarBarca_1 = require("./ExtraLeaders/Carthaginian/HamilcarBarca");
 const Hormuzi_1 = require("./Hormuzi/Hormuzi");
 const attributes_11 = require("./Hormuzi/attributes");
 const cityNames_11 = require("./Hormuzi/cityNames");
@@ -461,13 +460,14 @@ exports.extraLeaders = [
     [Sioux_1.default, [RedCloud_1.default, SpottedTail_1.default]],
     [Brazilian_1.default, [IsabelPrincessImperial_1.default, GetulioVargas_1.default]],
     [Australian_1.default, [RobertMenzies_1.default, EdmundBarton_1.default]],
-    [Carthaginian_1.default, [Dido_1.default, HamilcarBarca_1.default]],
+    [Carthaginian_1.default, [Dido_1.default]],
     [Celtic_1.default, [Boudica_1.default, Cartimandua_1.default, Vercingetorix_1.default]],
     [Persian_1.default, [CyrusTheGreat_1.default, DariusI_1.default, Boran_1.default]],
 ];
 /**
- * City names another civilization's package gives it, which belong to one of these instead: a game with both
- *  should give the name to the second (Sumer's cities, which the Babylonian list has, say).
+ * City names another civilization's package gives it that one of these has too: a game with both should give the name
+ *  to the second, so no two cities share it (Sumer's cities, which the Babylonian list has, say, or Kyzyl, the Tuvans'
+ *  capital, which the Russian list has).
  */
 exports.cityNameMoves = [
     ['Ur', Babylonian_1.default, Sumerian_1.default],

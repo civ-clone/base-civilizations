@@ -19,11 +19,11 @@ export const cityNames: string[] = [
   'Hisar',
   'Jizzakh',
   'Akhsikath',
-  'Shiberghan',
   'Astarabad',
   'Sabzevar',
   'Istaravshan',
   'Qubadiyan',
+  'Nasaf',
 ];
 
 export default cityNames;

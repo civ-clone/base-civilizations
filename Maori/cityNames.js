@@ -6,12 +6,12 @@ exports.cityNames = void 0;
  *  (core-civilization's `CityNameRegistry`, the first as the capital), as nothing here registers itself.
  */
 exports.cityNames = [
+    'Ngāruawāhia',
     'Te Whanganui-a-Tara',
     'Tāmaki Makaurau',
     'Ōtautahi',
     'Ōtepoti',
     'Kirikiriroa',
-    'Ngāruawāhia',
     'Tauranga',
     'Rotorua',
     'Ahuriri',

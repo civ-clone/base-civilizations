@@ -3,9 +3,9 @@
  *  (core-civilization's `CityNameRegistry`, the first as the capital), as nothing here registers itself.
  */
 export const cityNames: string[] = [
+  'Turkistan',
   'Almaty',
   'Astana',
-  'Turkistan',
   'Sygnak',
   'Otrar',
   'Sayram',

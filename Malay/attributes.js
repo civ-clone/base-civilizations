@@ -7,7 +7,7 @@ exports.attributes = void 0;
  */
 exports.attributes = {
     people: 'Malay',
-    nation: 'the Malacca Sultanate',
+    nation: 'the Malay Sultanates',
     colors: ['#010066', '#FFCC00'],
     awayColors: [
         ['#CC0001', '#FFFFFF'],

@@ -3,12 +3,12 @@
  *  (core-civilization's `CityNameRegistry`, the first as the capital), as nothing here registers itself.
  */
 export const cityNames: string[] = [
+  'Ngāruawāhia',
   'Te Whanganui-a-Tara',
   'Tāmaki Makaurau',
   'Ōtautahi',
   'Ōtepoti',
   'Kirikiriroa',
-  'Ngāruawāhia',
   'Tauranga',
   'Rotorua',
   'Ahuriri',

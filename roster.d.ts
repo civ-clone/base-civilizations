@@ -18,8 +18,9 @@ export declare const cityStates: RosterEntry[];
 /** More leaders for civilizations of other packages, for a game that has them. */
 export declare const extraLeaders: [typeof Civilization, (typeof Leader)[]][];
 /**
- * City names another civilization's package gives it, which belong to one of these instead: a game with both
- *  should give the name to the second (Sumer's cities, which the Babylonian list has, say).
+ * City names another civilization's package gives it that one of these has too: a game with both should give the name
+ *  to the second, so no two cities share it (Sumer's cities, which the Babylonian list has, say, or Kyzyl, the Tuvans'
+ *  capital, which the Russian list has).
  */
 export declare const cityNameMoves: [
   string,

@@ -42,7 +42,6 @@ import GetulioVargas from './ExtraLeaders/Brazilian/GetulioVargas';
 import Giblite from './Giblite/Giblite';
 import gibliteAttributes from './Giblite/attributes';
 import gibliteCityNames from './Giblite/cityNames';
-import HamilcarBarca from './ExtraLeaders/Carthaginian/HamilcarBarca';
 import Hormuzi from './Hormuzi/Hormuzi';
 import hormuziAttributes from './Hormuzi/attributes';
 import hormuziCityNames from './Hormuzi/cityNames';
@@ -602,14 +601,15 @@ export const extraLeaders: [typeof Civilization, (typeof Leader)[]][] = [
   [Sioux, [RedCloud, SpottedTail]],
   [Brazilian, [IsabelPrincessImperial, GetulioVargas]],
   [Australian, [RobertMenzies, EdmundBarton]],
-  [Carthaginian, [Dido, HamilcarBarca]],
+  [Carthaginian, [Dido]],
   [Celtic, [Boudica, Cartimandua, Vercingetorix]],
   [Persian, [CyrusTheGreat, DariusI, Boran]],
 ];
 
 /**
- * City names another civilization's package gives it, which belong to one of these instead: a game with both
- *  should give the name to the second (Sumer's cities, which the Babylonian list has, say).
+ * City names another civilization's package gives it that one of these has too: a game with both should give the name
+ *  to the second, so no two cities share it (Sumer's cities, which the Babylonian list has, say, or Kyzyl, the Tuvans'
+ *  capital, which the Russian list has).
  */
 export const cityNameMoves: [
   string,
