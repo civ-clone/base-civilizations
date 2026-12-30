@@ -1,0 +1,16 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Cleopatra = void 0;
+const Leader_1 = require("@civ-clone/core-civilization/Leader");
+const Egyptian_1 = require("@civ-clone/base-civilization-egyptian/Egyptian");
+class Cleopatra extends Leader_1.default {
+    static civilization() {
+        return Egyptian_1.default;
+    }
+    name() {
+        return 'Cleopatra';
+    }
+}
+exports.Cleopatra = Cleopatra;
+exports.default = Cleopatra;
+//# sourceMappingURL=Cleopatra.js.map
