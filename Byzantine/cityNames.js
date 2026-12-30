@@ -28,7 +28,7 @@ exports.cityNames = [
     'Cherson',
     'Dorostolon',
     'Dorylaeum',
-    'Philippopolis',
+    'Mesembria',
     'Melitene',
     'Theodosiopolis',
 ];

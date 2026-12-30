@@ -25,7 +25,7 @@ export const cityNames: string[] = [
   'Cherson',
   'Dorostolon',
   'Dorylaeum',
-  'Philippopolis',
+  'Mesembria',
   'Melitene',
   'Theodosiopolis',
 ];
