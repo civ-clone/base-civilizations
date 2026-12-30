@@ -6,6 +6,7 @@ import {
   extraCityNames,
   extraLeaders,
 } from '../roster';
+import { unplacedCivilizations, unplacedLeaders } from '../unplaced';
 import Civilization from '@civ-clone/core-civilization/Civilization';
 import Leader from '@civ-clone/core-civilization/Leader';
 import { expect } from 'chai';
@@ -13,12 +14,17 @@ import { typeNameOf } from '@civ-clone/core-data-object/DataObject';
 
 const colour = /^#[0-9A-F]{6}$/;
 
-const all: RosterEntry[] = [...civilizations, ...cityStates];
+const all: RosterEntry[] = [
+  ...civilizations,
+  ...cityStates,
+  ...unplacedCivilizations,
+];
 
 describe('roster', (): void => {
-  it('has 34 civilizations and 8 city states', (): void => {
+  it('has 34 civilizations, 8 city states and 8 civilizations with no start on the Earth yet', (): void => {
     expect(civilizations).to.have.length(34);
     expect(cityStates).to.have.length(8);
+    expect(unplacedCivilizations).to.have.length(8);
   });
 
   it('has each civilization once, extending Civilization directly and saved by its own name', (): void => {
@@ -38,7 +44,7 @@ describe('roster', (): void => {
       ...all.flatMap(([, leaders]) =>
         leaders.map((LeaderType) => LeaderType.name)
       ),
-      ...extraLeaders.flatMap(([, leaders]) =>
+      ...[...extraLeaders, ...unplacedLeaders].flatMap(([, leaders]) =>
         leaders.map((LeaderType) => LeaderType.name)
       ),
     ];
@@ -61,13 +67,15 @@ describe('roster', (): void => {
   });
 
   it('has extra leaders belonging to the civilization they are listed with', (): void => {
-    extraLeaders.forEach(([CivilizationType, leaders]): void => {
-      expect(leaders).to.not.be.empty;
-      leaders.forEach((LeaderType): void => {
-        expect(Object.getPrototypeOf(LeaderType)).to.equal(Leader);
-        expect(LeaderType.civilization()).to.equal(CivilizationType);
-      });
-    });
+    [...extraLeaders, ...unplacedLeaders].forEach(
+      ([CivilizationType, leaders]): void => {
+        expect(leaders).to.not.be.empty;
+        leaders.forEach((LeaderType): void => {
+          expect(Object.getPrototypeOf(LeaderType)).to.equal(Leader);
+          expect(LeaderType.civilization()).to.equal(CivilizationType);
+        });
+      }
+    );
   });
 
   it('has a people, a nation, two colours and away colours for each', (): void => {
@@ -90,7 +98,7 @@ describe('roster', (): void => {
   });
 
   it('marks city states, and only city states, city-state only, with their one city', (): void => {
-    civilizations.forEach(
+    [...civilizations, ...unplacedCivilizations].forEach(
       ([, , attributes]) => expect(attributes.cityStateOnly).to.be.undefined
     );
     cityStates.forEach(([CivilizationType, , attributes, cityNames]): void => {
@@ -100,8 +108,9 @@ describe('roster', (): void => {
   });
 
   it('has at least 20 city names for each civilization, none repeated anywhere in the roster', (): void => {
-    civilizations.forEach(([CivilizationType, , , cityNames]) =>
-      expect(cityNames.length, CivilizationType.name).to.be.at.least(20)
+    [...civilizations, ...unplacedCivilizations].forEach(
+      ([CivilizationType, , , cityNames]) =>
+        expect(cityNames.length, CivilizationType.name).to.be.at.least(20)
     );
 
     const names = [
