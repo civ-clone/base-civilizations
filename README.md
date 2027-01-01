@@ -12,6 +12,10 @@ registers nothing: a game's rules (the Civilizations add-on, say) register what 
 - `cityNameMoves` and `extraCityNames`: names another package's civilization has that belong to one of these (Sumer's
   cities, which the Babylonian list has), and more names for those (Babylon's own).
 
+`registerCivilizations(game, [[Civilization, leaders], …])` (`lib/registerCivilizations`) registers a rule set's own
+civilizations, with the names, colours and cities of those whose packages register none (`ownNothing`), and city names for
+anybody (`spareCityNames`).
+
 `unplaced` has eight of the civilizations (Arabian, Byzantine, Dutch, Hittite, Iroquois, Korean, Mayan and Ottoman) and
 some of the leaders again, where they were before `roster` had them: Civilization III's rules take them from there. Use
 `roster` in anything new.

@@ -1,0 +1,32 @@
+/** Names for anybody's cities, once a civilization has used its own. */
+export const spareCityNames: string[] = [
+  'Cannae',
+  'Cremona',
+  'Crete',
+  'Cunaxa',
+  'Dublin',
+  'Issus',
+  'Prague',
+  'Salamis',
+  'Salzburg',
+  'Tarsus',
+  'Toronto',
+  'Geneva',
+  'Vilnius',
+  'Riga',
+  'Zagreb',
+  'Sofia',
+  'Belgrade',
+  'Bratislava',
+  'Ljubljana',
+  'Tallinn',
+  'Reykjavik',
+  'Valletta',
+  'Wellington',
+  'Canberra',
+  'Lima',
+  'La Paz',
+  'Montevideo',
+];
+
+export default spareCityNames;
