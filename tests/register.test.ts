@@ -10,6 +10,7 @@ import { LeaderRegistry } from '@civ-clone/core-civilization/LeaderRegistry';
 import { Spanish } from '@civ-clone/base-civilization-spanish/Spanish';
 import { Sumerian } from '../Sumerian/Sumerian';
 import { expect } from 'chai';
+import { extraCityNames } from '../roster';
 import { ownNothing } from '../ownNothing';
 import { registerCivilizations } from '../lib/registerCivilizations';
 import { spareCityNames } from '../spareCityNames';
@@ -86,6 +87,18 @@ describe('registerCivilizations', (): void => {
 
     expect(names(Babylonian)).not.to.include('Ur');
     expect(names(Sumerian)).to.include('Ur');
+  });
+
+  it('adds the names a civilization’s own list is short of, after its own', (): void => {
+    const [civilization, extra] = extraCityNames[0],
+      { names } = setUp([[civilization, []]]);
+
+    expect(names(civilization).slice(-extra.length)).to.deep.equal(extra);
+    expect(
+      setUp([])
+        .names(civilization)
+        .filter((name) => extra.includes(name))
+    ).to.deep.equal([]);
   });
 
   it('has names for anybody that are nobody’s', (): void => {

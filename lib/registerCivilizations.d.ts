@@ -15,8 +15,11 @@ export interface CivilizationRegistries {
  * A rule set's own civilizations and their leaders, in the order given, into `game`'s registries: with the names, colours
  *  and cities of those whose packages register none, and `spares`, city names for anybody.
  *
- * A name two of them have goes to the one it belongs to (`cityNameMoves`: Babylon's list has Sumer's cities), and one that
- *  any of them has isn't a spare.
+ * The names `cityNameMoves` has go from one of them to the other (Babylon's list has Sumer's cities), and one that any of
+ *  them has isn't a spare. Others that two lists share stay in both.
+ *
+ * It's for a game with no other civilizations yet, once: what adds to those of a rule set looks at what they have first,
+ *  as the civilizations add-on does.
  */
 export declare const registerCivilizations: (
   game: CivilizationRegistries,

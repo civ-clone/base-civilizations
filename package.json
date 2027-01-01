@@ -44,6 +44,7 @@
     "@civ-clone/base-civilization-roman": "^0.1.4",
     "@civ-clone/base-civilization-russian": "^0.1.2",
     "@civ-clone/base-civilization-sioux": "^0.1.1",
+    "@civ-clone/base-civilization-spanish": "^0.2.0",
     "@civ-clone/core-civilization": "^0.1.9",
     "@civ-clone/core-data-object": "^0.1.19",
     "@civ-clone/core-rule": "^0.1.9",
