@@ -1,149 +1,234 @@
+import AbdAlMalik from './Arabian/Leaders/AbdAlMalik';
 import Afghan from './Afghan/Afghan';
-import afghanAttributes from './Afghan/attributes';
-import afghanCityNames from './Afghan/cityNames';
 import American from '@civ-clone/base-civilization-american/American';
+import Arabian from './Arabian/Arabian';
 import Argentine from './Argentine/Argentine';
-import argentineAttributes from './Argentine/attributes';
-import argentineCityNames from './Argentine/cityNames';
+import ArwaAlSulayhi from './Arabian/Leaders/ArwaAlSulayhi';
+import Ashoka from './ExtraLeaders/Indian/Ashoka';
+import Augustus from './ExtraLeaders/Roman/Augustus';
 import Australian from '@civ-clone/base-civilization-australian/Australian';
 import Babylonian from '@civ-clone/base-civilization-babylonian/Babylonian';
+import BasilII from './Byzantine/Leaders/BasilII';
 import Belgian from './Belgian/Belgian';
-import belgianAttributes from './Belgian/attributes';
-import belgianCityNames from './Belgian/cityNames';
 import Boran from './ExtraLeaders/Persian/Boran';
 import Boudica from './ExtraLeaders/Celtic/Boudica';
 import Brazilian from '@civ-clone/base-civilization-brazilian/Brazilian';
 import Bulgarian from './Bulgarian/Bulgarian';
-import bulgarianAttributes from './Bulgarian/attributes';
-import bulgarianCityNames from './Bulgarian/cityNames';
+import Byzantine from './Byzantine/Byzantine';
 import Canadian from './Canadian/Canadian';
-import canadianAttributes from './Canadian/attributes';
-import canadianCityNames from './Canadian/cityNames';
+import Canasatego from './Iroquois/Leaders/Canasatego';
 import Carthaginian from '@civ-clone/base-civilization-carthaginian/Carthaginian';
 import Cartimandua from './ExtraLeaders/Celtic/Cartimandua';
 import Celtic from '@civ-clone/base-civilization-celtic/Celtic';
+import Charlemagne from './HolyRoman/Leaders/Charlemagne';
+import CharlesDeGaulle from './ExtraLeaders/French/CharlesDeGaulle';
+import Chinese from '@civ-clone/base-civilization-chinese/Chinese';
+import Cleopatra from './ExtraLeaders/Egyptian/Cleopatra';
 import Colombian from './Colombian/Colombian';
-import colombianAttributes from './Colombian/attributes';
-import colombianCityNames from './Colombian/cityNames';
 import CyrusTheGreat from './ExtraLeaders/Persian/CyrusTheGreat';
 import Czech from './Czech/Czech';
-import czechAttributes from './Czech/attributes';
-import czechCityNames from './Czech/cityNames';
 import Danish from './Danish/Danish';
-import danishAttributes from './Danish/attributes';
-import danishCityNames from './Danish/cityNames';
 import DariusI from './ExtraLeaders/Persian/DariusI';
 import Dido from './ExtraLeaders/Carthaginian/Dido';
+import Dutch from './Dutch/Dutch';
 import EdmundBarton from './ExtraLeaders/Australian/EdmundBarton';
+import Egyptian from '@civ-clone/base-civilization-egyptian/Egyptian';
+import English from '@civ-clone/base-civilization-english/English';
+import Ethiopian from '@civ-clone/base-civilization-ethiopian/Ethiopian';
 import Finnish from './Finnish/Finnish';
-import finnishAttributes from './Finnish/attributes';
-import finnishCityNames from './Finnish/cityNames';
+import FranklinDRoosevelt from './ExtraLeaders/American/FranklinDRoosevelt';
+import FrederickBarbarossa from './HolyRoman/Leaders/FrederickBarbarossa';
+import French from '@civ-clone/base-civilization-french/French';
+import German from '@civ-clone/base-civilization-german/German';
 import GetulioVargas from './ExtraLeaders/Brazilian/GetulioVargas';
 import Giblite from './Giblite/Giblite';
-import gibliteAttributes from './Giblite/attributes';
-import gibliteCityNames from './Giblite/cityNames';
+import Greek from '@civ-clone/base-civilization-greek/Greek';
+import HarunAlRashid from './Arabian/Leaders/HarunAlRashid';
+import Hatshepsut from './ExtraLeaders/Egyptian/Hatshepsut';
+import HattusiliI from './Hittite/Leaders/HattusiliI';
+import HenryTheNavigator from './ExtraLeaders/Portuguese/HenryTheNavigator';
+import Hiawatha from './Iroquois/Leaders/Hiawatha';
+import Hittite from './Hittite/Hittite';
+import HolyRoman from './HolyRoman/HolyRoman';
 import Hormuzi from './Hormuzi/Hormuzi';
-import hormuziAttributes from './Hormuzi/attributes';
-import hormuziCityNames from './Hormuzi/cityNames';
 import Hungarian from './Hungarian/Hungarian';
-import hungarianAttributes from './Hungarian/attributes';
-import hungarianCityNames from './Hungarian/cityNames';
+import Indian from '@civ-clone/base-civilization-indian/Indian';
+import IreneOfAthens from './Byzantine/Leaders/IreneOfAthens';
 import Irish from './Irish/Irish';
-import irishAttributes from './Irish/attributes';
-import irishCityNames from './Irish/cityNames';
+import Iroquois from './Iroquois/Iroquois';
 import IsabelPrincessImperial from './ExtraLeaders/Brazilian/IsabelPrincessImperial';
+import Jigonhsasee from './Iroquois/Leaders/Jigonhsasee';
+import JoanOfArc from './ExtraLeaders/French/JoanOfArc';
+import JoaoII from './Portuguese/Leaders/JoaoII';
+import JustinianI from './Byzantine/Leaders/JustinianI';
 import Kazakh from './Kazakh/Kazakh';
-import kazakhAttributes from './Kazakh/attributes';
-import kazakhCityNames from './Kazakh/cityNames';
+import KinichJanaabPakal from './Mayan/Leaders/KinichJanaabPakal';
+import Korean from './Korean/Korean';
+import KosemSultan from './Ottoman/Leaders/KosemSultan';
+import KublaiKhan from './ExtraLeaders/Mongol/KublaiKhan';
+import LadySixSky from './Mayan/Leaders/LadySixSky';
 import Latvian from './Latvian/Latvian';
-import latvianAttributes from './Latvian/attributes';
-import latvianCityNames from './Latvian/cityNames';
 import Lithuanian from './Lithuanian/Lithuanian';
-import lithuanianAttributes from './Lithuanian/attributes';
-import lithuanianCityNames from './Lithuanian/cityNames';
+import LouisXIV from './ExtraLeaders/French/LouisXIV';
 import Malagasy from './Malagasy/Malagasy';
-import malagasyAttributes from './Malagasy/attributes';
-import malagasyCityNames from './Malagasy/cityNames';
 import Malay from './Malay/Malay';
-import malayAttributes from './Malay/attributes';
-import malayCityNames from './Malay/cityNames';
 import Maori from './Maori/Maori';
-import maoriAttributes from './Maori/attributes';
-import maoriCityNames from './Maori/cityNames';
+import MauriceOfNassau from './Dutch/Leaders/MauriceOfNassau';
+import Mayan from './Mayan/Mayan';
+import MehmedII from './Ottoman/Leaders/MehmedII';
 import Monegasque from './Monegasque/Monegasque';
-import monegasqueAttributes from './Monegasque/attributes';
-import monegasqueCityNames from './Monegasque/cityNames';
+import Mongol from '@civ-clone/base-civilization-mongol/Mongol';
 import Moroccan from './Moroccan/Moroccan';
-import moroccanAttributes from './Moroccan/attributes';
-import moroccanCityNames from './Moroccan/cityNames';
+import MursiliI from './Hittite/Leaders/MursiliI';
 import Nepalese from './Nepalese/Nepalese';
-import nepaleseAttributes from './Nepalese/attributes';
-import nepaleseCityNames from './Nepalese/cityNames';
+import OsmanI from './Ottoman/Leaders/OsmanI';
+import OttoTheGreat from './HolyRoman/Leaders/OttoTheGreat';
+import Ottoman from './Ottoman/Ottoman';
 import Panamanian from './Panamanian/Panamanian';
-import panamanianAttributes from './Panamanian/attributes';
-import panamanianCityNames from './Panamanian/cityNames';
+import Pericles from './ExtraLeaders/Greek/Pericles';
 import Persian from '@civ-clone/base-civilization-persian/Persian';
+import PeterTheGreat from './ExtraLeaders/Russian/PeterTheGreat';
 import Polish from './Polish/Polish';
-import polishAttributes from './Polish/attributes';
-import polishCityNames from './Polish/cityNames';
 import Portuguese from './Portuguese/Portuguese';
-import portugueseAttributes from './Portuguese/attributes';
-import portugueseCityNames from './Portuguese/cityNames';
+import Puduhepa from './Hittite/Leaders/Puduhepa';
+import QinShiHuang from './ExtraLeaders/Chinese/QinShiHuang';
 import Ragusan from './Ragusan/Ragusan';
-import ragusanAttributes from './Ragusan/attributes';
-import ragusanCityNames from './Ragusan/cityNames';
 import RedCloud from './ExtraLeaders/Sioux/RedCloud';
 import RobertMenzies from './ExtraLeaders/Australian/RobertMenzies';
+import Roman from '@civ-clone/base-civilization-roman/Roman';
 import Romanian from './Romanian/Romanian';
-import romanianAttributes from './Romanian/attributes';
-import romanianCityNames from './Romanian/cityNames';
 import Russian from '@civ-clone/base-civilization-russian/Russian';
+import Saladin from './Arabian/Leaders/Saladin';
 import Scottish from './Scottish/Scottish';
-import scottishAttributes from './Scottish/attributes';
-import scottishCityNames from './Scottish/cityNames';
+import SejongTheGreat from './Korean/Leaders/SejongTheGreat';
+import Seondeok from './Korean/Leaders/Seondeok';
 import Serbian from './Serbian/Serbian';
-import serbianAttributes from './Serbian/attributes';
-import serbianCityNames from './Serbian/cityNames';
 import Sidonian from './Sidonian/Sidonian';
-import sidonianAttributes from './Sidonian/attributes';
-import sidonianCityNames from './Sidonian/cityNames';
 import Singaporean from './Singaporean/Singaporean';
-import singaporeanAttributes from './Singaporean/attributes';
-import singaporeanCityNames from './Singaporean/cityNames';
 import Sioux from '@civ-clone/base-civilization-sioux/Sioux';
 import Slovak from './Slovak/Slovak';
+import SmokeJaguar from './Mayan/Leaders/SmokeJaguar';
+import Somali from './Somali/Somali';
+import SouthAfrican from './SouthAfrican/SouthAfrican';
+import SpottedTail from './ExtraLeaders/Sioux/SpottedTail';
+import SuleimanTheMagnificent from './Ottoman/Leaders/SuleimanTheMagnificent';
+import Sumerian from './Sumerian/Sumerian';
+import SuppiluliumaI from './Hittite/Leaders/SuppiluliumaI';
+import TaejoWangGeon from './Korean/Leaders/TaejoWangGeon';
+import Theodora from './Byzantine/Leaders/Theodora';
+import Theophanu from './HolyRoman/Leaders/Theophanu';
+import Tibetan from './Tibetan/Tibetan';
+import Timurid from './Timurid/Timurid';
+import Tuvan from './Tuvan/Tuvan';
+import Ukrainian from './Ukrainian/Ukrainian';
+import Vatican from './Vatican/Vatican';
+import Venetian from './Venetian/Venetian';
+import Vercingetorix from './ExtraLeaders/Celtic/Vercingetorix';
+import Victoria from './ExtraLeaders/English/Victoria';
+import Wilhelmina from './Dutch/Leaders/Wilhelmina';
+import WilliamOfOrange from './Dutch/Leaders/WilliamOfOrange';
+import Yoruba from './Yoruba/Yoruba';
+import ZaraYaqob from './ExtraLeaders/Ethiopian/ZaraYaqob';
+import afghanAttributes from './Afghan/attributes';
+import afghanCityNames from './Afghan/cityNames';
+import arabianAttributes from './Arabian/attributes';
+import arabianCityNames from './Arabian/cityNames';
+import argentineAttributes from './Argentine/attributes';
+import argentineCityNames from './Argentine/cityNames';
+import belgianAttributes from './Belgian/attributes';
+import belgianCityNames from './Belgian/cityNames';
+import bulgarianAttributes from './Bulgarian/attributes';
+import bulgarianCityNames from './Bulgarian/cityNames';
+import byzantineAttributes from './Byzantine/attributes';
+import byzantineCityNames from './Byzantine/cityNames';
+import canadianAttributes from './Canadian/attributes';
+import canadianCityNames from './Canadian/cityNames';
+import colombianAttributes from './Colombian/attributes';
+import colombianCityNames from './Colombian/cityNames';
+import czechAttributes from './Czech/attributes';
+import czechCityNames from './Czech/cityNames';
+import danishAttributes from './Danish/attributes';
+import danishCityNames from './Danish/cityNames';
+import dutchAttributes from './Dutch/attributes';
+import dutchCityNames from './Dutch/cityNames';
+import finnishAttributes from './Finnish/attributes';
+import finnishCityNames from './Finnish/cityNames';
+import gibliteAttributes from './Giblite/attributes';
+import gibliteCityNames from './Giblite/cityNames';
+import hittiteAttributes from './Hittite/attributes';
+import hittiteCityNames from './Hittite/cityNames';
+import holyRomanAttributes from './HolyRoman/attributes';
+import holyRomanCityNames from './HolyRoman/cityNames';
+import hormuziAttributes from './Hormuzi/attributes';
+import hormuziCityNames from './Hormuzi/cityNames';
+import hungarianAttributes from './Hungarian/attributes';
+import hungarianCityNames from './Hungarian/cityNames';
+import irishAttributes from './Irish/attributes';
+import irishCityNames from './Irish/cityNames';
+import iroquoisAttributes from './Iroquois/attributes';
+import iroquoisCityNames from './Iroquois/cityNames';
+import kazakhAttributes from './Kazakh/attributes';
+import kazakhCityNames from './Kazakh/cityNames';
+import koreanAttributes from './Korean/attributes';
+import koreanCityNames from './Korean/cityNames';
+import latvianAttributes from './Latvian/attributes';
+import latvianCityNames from './Latvian/cityNames';
+import lithuanianAttributes from './Lithuanian/attributes';
+import lithuanianCityNames from './Lithuanian/cityNames';
+import malagasyAttributes from './Malagasy/attributes';
+import malagasyCityNames from './Malagasy/cityNames';
+import malayAttributes from './Malay/attributes';
+import malayCityNames from './Malay/cityNames';
+import maoriAttributes from './Maori/attributes';
+import maoriCityNames from './Maori/cityNames';
+import mayanAttributes from './Mayan/attributes';
+import mayanCityNames from './Mayan/cityNames';
+import monegasqueAttributes from './Monegasque/attributes';
+import monegasqueCityNames from './Monegasque/cityNames';
+import moroccanAttributes from './Moroccan/attributes';
+import moroccanCityNames from './Moroccan/cityNames';
+import nepaleseAttributes from './Nepalese/attributes';
+import nepaleseCityNames from './Nepalese/cityNames';
+import ottomanAttributes from './Ottoman/attributes';
+import ottomanCityNames from './Ottoman/cityNames';
+import panamanianAttributes from './Panamanian/attributes';
+import panamanianCityNames from './Panamanian/cityNames';
+import polishAttributes from './Polish/attributes';
+import polishCityNames from './Polish/cityNames';
+import portugueseAttributes from './Portuguese/attributes';
+import portugueseCityNames from './Portuguese/cityNames';
+import ragusanAttributes from './Ragusan/attributes';
+import ragusanCityNames from './Ragusan/cityNames';
+import romanianAttributes from './Romanian/attributes';
+import romanianCityNames from './Romanian/cityNames';
+import scottishAttributes from './Scottish/attributes';
+import scottishCityNames from './Scottish/cityNames';
+import serbianAttributes from './Serbian/attributes';
+import serbianCityNames from './Serbian/cityNames';
+import sidonianAttributes from './Sidonian/attributes';
+import sidonianCityNames from './Sidonian/cityNames';
+import singaporeanAttributes from './Singaporean/attributes';
+import singaporeanCityNames from './Singaporean/cityNames';
 import slovakAttributes from './Slovak/attributes';
 import slovakCityNames from './Slovak/cityNames';
-import Somali from './Somali/Somali';
 import somaliAttributes from './Somali/attributes';
 import somaliCityNames from './Somali/cityNames';
-import SouthAfrican from './SouthAfrican/SouthAfrican';
 import southAfricanAttributes from './SouthAfrican/attributes';
 import southAfricanCityNames from './SouthAfrican/cityNames';
-import SpottedTail from './ExtraLeaders/Sioux/SpottedTail';
-import Sumerian from './Sumerian/Sumerian';
 import sumerianAttributes from './Sumerian/attributes';
 import sumerianCityNames from './Sumerian/cityNames';
-import Tibetan from './Tibetan/Tibetan';
 import tibetanAttributes from './Tibetan/attributes';
 import tibetanCityNames from './Tibetan/cityNames';
-import Timurid from './Timurid/Timurid';
 import timuridAttributes from './Timurid/attributes';
 import timuridCityNames from './Timurid/cityNames';
-import Tuvan from './Tuvan/Tuvan';
 import tuvanAttributes from './Tuvan/attributes';
 import tuvanCityNames from './Tuvan/cityNames';
-import Ukrainian from './Ukrainian/Ukrainian';
 import ukrainianAttributes from './Ukrainian/attributes';
 import ukrainianCityNames from './Ukrainian/cityNames';
-import Vatican from './Vatican/Vatican';
 import vaticanAttributes from './Vatican/attributes';
 import vaticanCityNames from './Vatican/cityNames';
-import Venetian from './Venetian/Venetian';
 import venetianAttributes from './Venetian/attributes';
 import venetianCityNames from './Venetian/cityNames';
-import Vercingetorix from './ExtraLeaders/Celtic/Vercingetorix';
-import Yoruba from './Yoruba/Yoruba';
 import yorubaAttributes from './Yoruba/attributes';
 import yorubaCityNames from './Yoruba/cityNames';
 import {
@@ -535,7 +620,7 @@ export const civilizations: RosterEntry[] = [
   ],
   [
     Portuguese,
-    [AfonsoI, ManuelI, MariaI, MariaII],
+    [AfonsoI, ManuelI, MariaI, MariaII, HenryTheNavigator, JoaoII],
     portugueseAttributes,
     portugueseCityNames,
   ],
@@ -556,6 +641,60 @@ export const civilizations: RosterEntry[] = [
     [CGEMannerheim, KJStahlberg, UrhoKekkonen],
     finnishAttributes,
     finnishCityNames,
+  ],
+  [
+    Arabian,
+    [AbdAlMalik, HarunAlRashid, ArwaAlSulayhi, Saladin],
+    arabianAttributes,
+    arabianCityNames,
+  ],
+  [
+    Byzantine,
+    [JustinianI, BasilII, IreneOfAthens, Theodora],
+    byzantineAttributes,
+    byzantineCityNames,
+  ],
+  [
+    Dutch,
+    [WilliamOfOrange, MauriceOfNassau, Wilhelmina],
+    dutchAttributes,
+    dutchCityNames,
+  ],
+  [
+    Hittite,
+    [HattusiliI, MursiliI, SuppiluliumaI, Puduhepa],
+    hittiteAttributes,
+    hittiteCityNames,
+  ],
+  [
+    Iroquois,
+    [Hiawatha, Jigonhsasee, Canasatego],
+    iroquoisAttributes,
+    iroquoisCityNames,
+  ],
+  [
+    Korean,
+    [TaejoWangGeon, SejongTheGreat, Seondeok],
+    koreanAttributes,
+    koreanCityNames,
+  ],
+  [
+    Mayan,
+    [KinichJanaabPakal, SmokeJaguar, LadySixSky],
+    mayanAttributes,
+    mayanCityNames,
+  ],
+  [
+    Ottoman,
+    [OsmanI, MehmedII, SuleimanTheMagnificent, KosemSultan],
+    ottomanAttributes,
+    ottomanCityNames,
+  ],
+  [
+    HolyRoman,
+    [Charlemagne, OttoTheGreat, Theophanu, FrederickBarbarossa],
+    holyRomanAttributes,
+    holyRomanCityNames,
   ],
 ];
 
@@ -604,6 +743,17 @@ export const extraLeaders: [typeof Civilization, (typeof Leader)[]][] = [
   [Carthaginian, [Dido]],
   [Celtic, [Boudica, Cartimandua, Vercingetorix]],
   [Persian, [CyrusTheGreat, DariusI, Boran]],
+  [Ethiopian, [ZaraYaqob]],
+  [American, [FranklinDRoosevelt]],
+  [Egyptian, [Cleopatra, Hatshepsut]],
+  [English, [Victoria]],
+  [French, [JoanOfArc, LouisXIV, CharlesDeGaulle]],
+  [Russian, [PeterTheGreat]],
+  [Chinese, [QinShiHuang]],
+  [Greek, [Pericles]],
+  [Indian, [Ashoka]],
+  [Mongol, [KublaiKhan]],
+  [Roman, [Augustus]],
 ];
 
 /**
@@ -637,6 +787,7 @@ export const cityNameMoves: [
   ['Urum', Babylonian, Sumerian],
   ['Kyzyl', Russian, Tuvan],
   ['Vancouver', American, Canadian],
+  ['Aachen', German, HolyRoman],
 ];
 
 /** More city names for civilizations of other packages, after their own, for a game that has them. */
