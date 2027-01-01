@@ -14,17 +14,56 @@ import { typeNameOf } from '@civ-clone/core-data-object/DataObject';
 
 const colour = /^#[0-9A-F]{6}$/;
 
-const all: RosterEntry[] = [
-  ...civilizations,
-  ...cityStates,
-  ...unplacedCivilizations,
-];
+const all: RosterEntry[] = [...civilizations, ...cityStates];
 
 describe('roster', (): void => {
-  it('has 34 civilizations, 8 city states and 8 civilizations with no start on the Earth yet', (): void => {
-    expect(civilizations).to.have.length(34);
+  it('has 43 civilizations and 8 city states', (): void => {
+    expect(civilizations).to.have.length(43);
     expect(cityStates).to.have.length(8);
-    expect(unplacedCivilizations).to.have.length(8);
+  });
+
+  it('still gives the eight civilizations Civilization III takes from `unplaced`, and their leaders', (): void => {
+    expect(
+      unplacedCivilizations.map(([CivilizationType]) => CivilizationType.name)
+    ).to.eql([
+      'Arabian',
+      'Byzantine',
+      'Dutch',
+      'Hittite',
+      'Iroquois',
+      'Korean',
+      'Mayan',
+      'Ottoman',
+    ]);
+    unplacedCivilizations.forEach((entry) =>
+      expect(civilizations).to.include(entry)
+    );
+
+    const leaders = [...civilizations, ...extraLeaders].flatMap(
+      ([, leaders]) => leaders
+    );
+
+    unplacedLeaders.forEach(([, unplaced]) =>
+      expect(leaders).to.include.members(unplaced)
+    );
+  });
+
+  // A random draw picks in this order, so what was here keeps its place.
+  it('has its newest civilizations last', (): void => {
+    expect(
+      civilizations.slice(33).map(([CivilizationType]) => CivilizationType.name)
+    ).to.eql([
+      'Finnish',
+      'Arabian',
+      'Byzantine',
+      'Dutch',
+      'Hittite',
+      'Iroquois',
+      'Korean',
+      'Mayan',
+      'Ottoman',
+      'HolyRoman',
+    ]);
   });
 
   it('has each civilization once, extending Civilization directly and saved by its own name', (): void => {
@@ -44,7 +83,7 @@ describe('roster', (): void => {
       ...all.flatMap(([, leaders]) =>
         leaders.map((LeaderType) => LeaderType.name)
       ),
-      ...[...extraLeaders, ...unplacedLeaders].flatMap(([, leaders]) =>
+      ...extraLeaders.flatMap(([, leaders]) =>
         leaders.map((LeaderType) => LeaderType.name)
       ),
     ];
@@ -67,15 +106,13 @@ describe('roster', (): void => {
   });
 
   it('has extra leaders belonging to the civilization they are listed with', (): void => {
-    [...extraLeaders, ...unplacedLeaders].forEach(
-      ([CivilizationType, leaders]): void => {
-        expect(leaders).to.not.be.empty;
-        leaders.forEach((LeaderType): void => {
-          expect(Object.getPrototypeOf(LeaderType)).to.equal(Leader);
-          expect(LeaderType.civilization()).to.equal(CivilizationType);
-        });
-      }
-    );
+    extraLeaders.forEach(([CivilizationType, leaders]): void => {
+      expect(leaders).to.not.be.empty;
+      leaders.forEach((LeaderType): void => {
+        expect(Object.getPrototypeOf(LeaderType)).to.equal(Leader);
+        expect(LeaderType.civilization()).to.equal(CivilizationType);
+      });
+    });
   });
 
   it('has a people, a nation, two colours and away colours for each', (): void => {
@@ -98,7 +135,7 @@ describe('roster', (): void => {
   });
 
   it('marks city states, and only city states, city-state only, with their one city', (): void => {
-    [...civilizations, ...unplacedCivilizations].forEach(
+    civilizations.forEach(
       ([, , attributes]) => expect(attributes.cityStateOnly).to.be.undefined
     );
     cityStates.forEach(([CivilizationType, , attributes, cityNames]): void => {
@@ -108,9 +145,8 @@ describe('roster', (): void => {
   });
 
   it('has at least 20 city names for each civilization, none repeated anywhere in the roster', (): void => {
-    [...civilizations, ...unplacedCivilizations].forEach(
-      ([CivilizationType, , , cityNames]) =>
-        expect(cityNames.length, CivilizationType.name).to.be.at.least(20)
+    civilizations.forEach(([CivilizationType, , , cityNames]) =>
+      expect(cityNames.length, CivilizationType.name).to.be.at.least(20)
     );
 
     const names = [
